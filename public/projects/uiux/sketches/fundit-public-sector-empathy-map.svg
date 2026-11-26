@@ -1,0 +1,90 @@
+<svg viewBox="0 0 760 760" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe Print','Bradley Hand','Comic Sans MS',cursive">
+  <defs>
+    <filter id="paperTexture" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="noise" seed="31"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.02 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="2" seed="14" result="turb"/>
+      <feDisplacementMap in="SourceGraphic" in2="turb" scale="6"/>
+    </filter>
+    <filter id="roughSmall" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="18" result="turb2"/>
+      <feDisplacementMap in="SourceGraphic" in2="turb2" scale="3"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="760" fill="#f2ede3"/>
+  <rect x="0" y="0" width="760" height="760" fill="#f2ede3" filter="url(#paperTexture)"/>
+
+  <g opacity="0.55">
+    <rect x="40" y="16" width="90" height="34" fill="#e9e0c8" transform="rotate(-7 85 33)"/>
+    <rect x="630" y="18" width="90" height="34" fill="#e9e0c8" transform="rotate(7 675 35)"/>
+  </g>
+
+  <text x="50" y="86" font-size="32" fill="#2c2a26" filter="url(#roughSmall)">Empathy mapping - public-sector FUNDIT</text>
+  <path d="M50,98 C220,108 400,92 520,102" stroke="#2c2a26" stroke-width="3" fill="none" filter="url(#rough)"/>
+
+  <!-- Card 1: Public-sector employee -->
+  <g filter="url(#rough)">
+    <rect x="40" y="130" width="330" height="580" rx="4" fill="#fffdf7" stroke="#2c2a26" stroke-width="3"/>
+  </g>
+  <circle cx="90" cy="172" r="22" fill="none" stroke="#2c2a26" stroke-width="2.5" filter="url(#roughSmall)"/>
+  <text x="122" y="180" font-size="21" fill="#2c2a26" filter="url(#roughSmall)">Public-sector employee</text>
+  <path d="M60,204 C220,212 300,200 350,208" stroke="#2c2a26" stroke-width="2" fill="none" filter="url(#roughSmall)"/>
+
+  <text x="60" y="244" font-size="17" fill="#b3452c" filter="url(#roughSmall)">SAYS / THINKS</text>
+  <text x="60" y="270" font-size="15" fill="#4a4740">"how do I even apply</text>
+  <text x="60" y="290" font-size="15" fill="#4a4740">for a loan?"</text>
+  <text x="60" y="314" font-size="15" fill="#4a4740">"how much do I still</text>
+  <text x="60" y="334" font-size="15" fill="#4a4740">owe, and can I get more?"</text>
+
+  <text x="60" y="380" font-size="17" fill="#2c6b4f" filter="url(#roughSmall)">NEEDS</text>
+  <text x="60" y="406" font-size="15" fill="#4a4740">an easy way to apply</text>
+  <text x="60" y="426" font-size="15" fill="#4a4740">without talking to sales,</text>
+  <text x="60" y="446" font-size="15" fill="#4a4740">visibility into what's left</text>
+  <text x="60" y="466" font-size="15" fill="#4a4740">to pay and what they qualify for</text>
+
+  <text x="60" y="512" font-size="17" fill="#8a4fae" filter="url(#roughSmall)">FEELS</text>
+  <text x="60" y="538" font-size="15" fill="#4a4740">stuck going through</text>
+  <text x="60" y="558" font-size="15" fill="#4a4740">customer support for everything</text>
+
+  <rect x="60" y="590" width="290" height="100" fill="none" stroke="#2c2a26" stroke-width="2" stroke-dasharray="6 5" filter="url(#roughSmall)"/>
+  <text x="75" y="615" font-size="15" fill="#2c2a26">give them one dashboard:</text>
+  <text x="75" y="638" font-size="15" fill="#2c2a26">apply, check balance,</text>
+  <text x="75" y="661" font-size="15" fill="#2c2a26">see eligibility, no more</text>
+  <text x="75" y="684" font-size="15" fill="#2c2a26">calling in for basics</text>
+
+  <!-- Card 2: Internal staff -->
+  <g filter="url(#rough)">
+    <rect x="390" y="130" width="330" height="580" rx="4" fill="#fffdf7" stroke="#2c2a26" stroke-width="3"/>
+  </g>
+  <rect x="412" y="152" width="40" height="40" rx="20" fill="none" stroke="#2c2a26" stroke-width="2.5" filter="url(#roughSmall)"/>
+  <text x="472" y="180" font-size="21" fill="#2c2a26" filter="url(#roughSmall)">Internal staff (FUNDIT)</text>
+  <path d="M410,204 C560,212 640,200 700,208" stroke="#2c2a26" stroke-width="2" fill="none" filter="url(#roughSmall)"/>
+
+  <text x="410" y="244" font-size="17" fill="#b3452c" filter="url(#roughSmall)">SAYS / THINKS</text>
+  <text x="410" y="270" font-size="15" fill="#4a4740">"let me check the</text>
+  <text x="410" y="290" font-size="15" fill="#4a4740">excel sheet again"</text>
+  <text x="410" y="314" font-size="15" fill="#4a4740">"whose desk is this</text>
+  <text x="410" y="334" font-size="15" fill="#4a4740">request sitting on now?"</text>
+
+  <text x="410" y="380" font-size="17" fill="#2c6b4f" filter="url(#roughSmall)">NEEDS</text>
+  <text x="410" y="406" font-size="15" fill="#4a4740">less manual excel</text>
+  <text x="410" y="426" font-size="15" fill="#4a4740">tracking, a faster approval</text>
+  <text x="410" y="446" font-size="15" fill="#4a4740">flow that doesn't route</text>
+  <text x="410" y="466" font-size="15" fill="#4a4740">manually office to office</text>
+
+  <text x="410" y="512" font-size="17" fill="#8a4fae" filter="url(#roughSmall)">FEELS</text>
+  <text x="410" y="538" font-size="15" fill="#4a4740">buried in support tickets,</text>
+  <text x="410" y="558" font-size="15" fill="#4a4740">sales can't convert leads fast</text>
+
+  <rect x="410" y="590" width="290" height="100" fill="none" stroke="#2c2a26" stroke-width="2" stroke-dasharray="6 5" filter="url(#roughSmall)"/>
+  <text x="425" y="615" font-size="15" fill="#2c2a26">swap excel and manual</text>
+  <text x="425" y="638" font-size="15" fill="#2c2a26">routing for one dashboard,</text>
+  <text x="425" y="661" font-size="15" fill="#2c2a26">faster approvals, and an</text>
+  <text x="425" y="684" font-size="15" fill="#2c2a26">easy onboarding step</text>
+
+  <text x="130" y="735" font-size="16" fill="#2c2a26" filter="url(#roughSmall)" transform="rotate(-1 130 735)">two audiences, one platform family</text>
+</svg>

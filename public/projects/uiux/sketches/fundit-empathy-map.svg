@@ -1,0 +1,114 @@
+<svg viewBox="0 0 1000 760" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe Print','Bradley Hand','Comic Sans MS',cursive">
+  <defs>
+    <filter id="paperTexture" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="noise" seed="11"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.02 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="2" seed="4" result="turb"/>
+      <feDisplacementMap in="SourceGraphic" in2="turb" scale="6"/>
+    </filter>
+    <filter id="roughSmall" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="8" result="turb2"/>
+      <feDisplacementMap in="SourceGraphic" in2="turb2" scale="3"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="760" fill="#f2ede3"/>
+  <rect x="0" y="0" width="1000" height="760" fill="#f2ede3" filter="url(#paperTexture)"/>
+
+  <g opacity="0.55">
+    <rect x="45" y="16" width="90" height="34" fill="#e9e0c8" transform="rotate(-7 90 33)"/>
+    <rect x="860" y="18" width="90" height="34" fill="#e9e0c8" transform="rotate(7 905 35)"/>
+  </g>
+
+  <text x="60" y="86" font-size="38" fill="#2c2a26" filter="url(#roughSmall)">Empathy mapping - three FUNDIT users</text>
+  <path d="M60,98 C260,108 480,92 620,102" stroke="#2c2a26" stroke-width="3" fill="none" filter="url(#rough)"/>
+
+  <!-- Card 1: Employee -->
+  <g filter="url(#rough)">
+    <rect x="50" y="130" width="290" height="580" rx="4" fill="#fffdf7" stroke="#2c2a26" stroke-width="3"/>
+  </g>
+  <circle cx="100" cy="172" r="22" fill="none" stroke="#2c2a26" stroke-width="2.5" filter="url(#roughSmall)"/>
+  <text x="132" y="180" font-size="22" fill="#2c2a26" filter="url(#roughSmall)">Employee</text>
+  <path d="M70,204 C220,212 280,200 320,208" stroke="#2c2a26" stroke-width="2" fill="none" filter="url(#roughSmall)"/>
+
+  <text x="70" y="244" font-size="17" fill="#b3452c" filter="url(#roughSmall)">SAYS / THINKS</text>
+  <text x="70" y="270" font-size="15" fill="#4a4740">"is my loan due soon?"</text>
+  <text x="70" y="294" font-size="15" fill="#4a4740">"how much more can I</text>
+  <text x="70" y="314" font-size="15" fill="#4a4740">borrow?"</text>
+
+  <text x="70" y="360" font-size="17" fill="#2c6b4f" filter="url(#roughSmall)">NEEDS</text>
+  <text x="70" y="386" font-size="15" fill="#4a4740">applies on the MVP,</text>
+  <text x="70" y="406" font-size="15" fill="#4a4740">but still calls to confirm</text>
+  <text x="70" y="430" font-size="15" fill="#4a4740">status, repayment history,</text>
+  <text x="70" y="450" font-size="15" fill="#4a4740">and where funds land</text>
+
+  <text x="70" y="496" font-size="17" fill="#8a4fae" filter="url(#roughSmall)">FEELS</text>
+  <text x="70" y="522" font-size="15" fill="#4a4740">anxious not knowing</text>
+  <text x="70" y="542" font-size="15" fill="#4a4740">"did it go through?"</text>
+
+  <rect x="70" y="580" width="250" height="90" fill="none" stroke="#2c2a26" stroke-width="2" stroke-dasharray="6 5" filter="url(#roughSmall)"/>
+  <text x="85" y="605" font-size="15" fill="#2c2a26">not very techie -&gt;</text>
+  <text x="85" y="628" font-size="15" fill="#2c2a26">keep it dead simple,</text>
+  <text x="85" y="651" font-size="15" fill="#2c2a26">guided, one path only</text>
+
+  <!-- Card 2: Company HR -->
+  <g filter="url(#rough)">
+    <rect x="360" y="130" width="290" height="580" rx="4" fill="#fffdf7" stroke="#2c2a26" stroke-width="3"/>
+  </g>
+  <rect x="382" y="152" width="40" height="40" rx="4" fill="none" stroke="#2c2a26" stroke-width="2.5" filter="url(#roughSmall)"/>
+  <text x="442" y="180" font-size="22" fill="#2c2a26" filter="url(#roughSmall)">Company HR</text>
+  <path d="M380,204 C500,212 580,200 630,208" stroke="#2c2a26" stroke-width="2" fill="none" filter="url(#roughSmall)"/>
+
+  <text x="380" y="244" font-size="17" fill="#b3452c" filter="url(#roughSmall)">SAYS / THINKS</text>
+  <text x="380" y="270" font-size="15" fill="#4a4740">"which of my staff</text>
+  <text x="380" y="290" font-size="15" fill="#4a4740">have active loans?"</text>
+  <text x="380" y="314" font-size="15" fill="#4a4740">"is this one eligible?"</text>
+
+  <text x="380" y="360" font-size="17" fill="#2c6b4f" filter="url(#roughSmall)">NEEDS</text>
+  <text x="380" y="386" font-size="15" fill="#4a4740">a dashboard of their own</text>
+  <text x="380" y="406" font-size="15" fill="#4a4740">(none existed before)</text>
+  <text x="380" y="430" font-size="15" fill="#4a4740">approve eligibility fast</text>
+  <text x="380" y="450" font-size="15" fill="#4a4740">track payroll repayment</text>
+
+  <text x="380" y="496" font-size="17" fill="#8a4fae" filter="url(#roughSmall)">FEELS</text>
+  <text x="380" y="522" font-size="15" fill="#4a4740">locked out - no visibility</text>
+  <text x="380" y="542" font-size="15" fill="#4a4740">into their own staff</text>
+
+  <rect x="380" y="580" width="250" height="90" fill="none" stroke="#2c2a26" stroke-width="2" stroke-dasharray="6 5" filter="url(#roughSmall)"/>
+  <text x="395" y="605" font-size="15" fill="#2c2a26">had ZERO dedicated</text>
+  <text x="395" y="628" font-size="15" fill="#2c2a26">view before -&gt; biggest</text>
+  <text x="395" y="651" font-size="15" fill="#2c2a26">gap in the old MVP</text>
+
+  <!-- Card 3: Internal staff -->
+  <g filter="url(#rough)">
+    <rect x="670" y="130" width="290" height="580" rx="4" fill="#fffdf7" stroke="#2c2a26" stroke-width="3"/>
+  </g>
+  <rect x="692" y="152" width="40" height="40" rx="20" fill="none" stroke="#2c2a26" stroke-width="2.5" filter="url(#roughSmall)"/>
+  <text x="752" y="180" font-size="22" fill="#2c2a26" filter="url(#roughSmall)">Internal staff</text>
+  <path d="M690,204 C820,212 900,200 940,208" stroke="#2c2a26" stroke-width="2" fill="none" filter="url(#roughSmall)"/>
+
+  <text x="690" y="244" font-size="17" fill="#b3452c" filter="url(#roughSmall)">SAYS / THINKS</text>
+  <text x="690" y="270" font-size="15" fill="#4a4740">"who's behind on</text>
+  <text x="690" y="290" font-size="15" fill="#4a4740">payments right now?"</text>
+  <text x="690" y="314" font-size="15" fill="#4a4740">"where's the risk?"</text>
+
+  <text x="690" y="360" font-size="17" fill="#2c6b4f" filter="url(#roughSmall)">NEEDS</text>
+  <text x="690" y="386" font-size="15" fill="#4a4740">totals, disbursed,</text>
+  <text x="690" y="406" font-size="15" fill="#4a4740">defaults at a glance</text>
+  <text x="690" y="430" font-size="15" fill="#4a4740">filter + export activity</text>
+  <text x="690" y="450" font-size="15" fill="#4a4740">by date range fast</text>
+
+  <text x="690" y="496" font-size="17" fill="#8a4fae" filter="url(#roughSmall)">FEELS</text>
+  <text x="690" y="522" font-size="15" fill="#4a4740">buried in the old MVP,</text>
+  <text x="690" y="542" font-size="15" fill="#4a4740">risk goes unnoticed</text>
+
+  <rect x="690" y="580" width="250" height="90" fill="none" stroke="#2c2a26" stroke-width="2" stroke-dasharray="6 5" filter="url(#roughSmall)"/>
+  <text x="705" y="605" font-size="15" fill="#2c2a26">command-center view -</text>
+  <text x="705" y="628" font-size="15" fill="#2c2a26">only the numbers that</text>
+  <text x="705" y="651" font-size="15" fill="#2c2a26">change a decision</text>
+
+  <text x="150" y="735" font-size="17" fill="#2c2a26" filter="url(#roughSmall)" transform="rotate(-1 150 735)">one data model, three very different needs</text>
+</svg>

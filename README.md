@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ife's portfolio
 
-## Getting Started
-
-First, run the development server:
+Next.js 16 + Tailwind 4 + Motion. White-first design with black and violet (`#6D28D9`) accents.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Deploy by importing the repo into Vercel (no extra config needed).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Before launch
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| What | Where |
+|---|---|
+| Resume PDF | Add `public/resume.pdf` (the header and About page link to it) |
+| Real client reviews | `src/data/reviews.ts`: replace the quotes and remove `placeholder: true` |
+| Blog posts | `content/blog/*.md`: the four posts are samples (`sample: true` shows a badge). Edit or delete them |
+| About copy | `src/app/about/page.tsx`: drafted from the old site, so check the timeline and numbers |
 
-## Learn More
+## Where things live
 
-To learn more about Next.js, take a look at the following resources:
+- **Contact details, WhatsApp, socials, clock city**: `src/data/site.ts`
+- **Case studies, selected work, more work**: `src/data/projects.ts`
+- **Orbit tools** (logo, ring, bubble size): `src/data/tools.ts`, logos in `public/tools/`
+- **Orbit animation**: `src/components/ToolsOrbit.tsx`
+- **Colours and fonts**: `src/app/globals.css` (`@theme`) and `src/app/layout.tsx`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Adding a blog post
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Create `content/blog/my-post.md`:
 
-## Deploy on Vercel
+```md
+---
+title: "Post title"
+excerpt: "One or two sentences."
+date: "2026-12-01"
+category: "UI/UX"
+readTime: "4 min read"
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Markdown content…
+```
