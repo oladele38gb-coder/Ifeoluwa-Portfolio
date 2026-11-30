@@ -4,6 +4,7 @@ import Link from "next/link";
 import {
   behance,
   bestWork,
+  linkLabel,
   moreWork,
   otherCaseStudies,
   otherSelectedWork,
@@ -87,7 +88,7 @@ export default function WorkPage() {
         <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {otherSelectedWork.map((p, i) => (
             <Reveal as="li" key={p.name} delay={(i % 3) * 0.06}>
-              <article className="group h-full overflow-hidden rounded-[20px] border border-line bg-mist">
+              <SmallCard href={p.href}>
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <Image
                     src={p.image!}
@@ -107,11 +108,18 @@ export default function WorkPage() {
                   <p className="mt-1.5 text-small leading-relaxed text-muted">
                     {p.blurb}
                   </p>
-                  <span className="mt-4 inline-block rounded-full bg-violet-soft px-2.5 py-1 font-mono text-small uppercase tracking-wider text-violet">
-                    {p.stack}
-                  </span>
+                  <div className="mt-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2.5">
+                    <span className="rounded-full bg-violet-soft px-2.5 py-1 font-mono text-small uppercase tracking-wider text-violet">
+                      {p.stack}
+                    </span>
+                    {p.href && (
+                      <span className="whitespace-nowrap text-small font-medium text-ink transition-colors group-hover:text-violet">
+                        {linkLabel(p.href)} ↗
+                      </span>
+                    )}
+                  </div>
                 </div>
-              </article>
+              </SmallCard>
             </Reveal>
           ))}
         </ul>
@@ -223,13 +231,13 @@ function BestCard({ p, wide }: { p: Showcase; wide: boolean }) {
           </span>
         </div>
         <p className="mt-1.5 text-small leading-relaxed text-muted">{p.blurb}</p>
-        <div className="mt-4 flex items-center justify-between gap-3">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2.5">
           <span className="rounded-full bg-violet-soft px-2.5 py-1 font-mono text-small uppercase tracking-wider text-violet">
             {p.tag}
           </span>
-          {p.caseStudy && (
-            <span className="text-small font-medium text-ink transition-colors group-hover:text-violet">
-              Read case study →
+          {(p.caseStudy || p.href) && (
+            <span className="whitespace-nowrap text-small font-medium text-ink transition-colors group-hover:text-violet">
+              {p.caseStudy ? "Read case study →" : `${linkLabel(p.href!)} ↗`}
             </span>
           )}
         </div>
@@ -238,13 +246,36 @@ function BestCard({ p, wide }: { p: Showcase; wide: boolean }) {
   );
   const cls =
     "group block h-full scroll-mt-28 overflow-hidden rounded-[22px] border border-line bg-mist transition-all duration-500 hover:-translate-y-1 hover:border-violet-mid hover:shadow-lift target:border-violet target:ring-4 target:ring-violet-soft";
-  return p.caseStudy ? (
-    <Link id={p.id} href={`/work/${p.caseStudy}`} className={cls}>
+  if (p.caseStudy)
+    return (
+      <Link id={p.id} href={`/work/${p.caseStudy}`} className={cls}>
+        {body}
+      </Link>
+    );
+  return p.href ? (
+    <a id={p.id} href={p.href} target="_blank" rel="noopener noreferrer" className={cls}>
       {body}
-    </Link>
+    </a>
   ) : (
     <article id={p.id} className={cls}>
       {body}
     </article>
+  );
+}
+
+/** Selected-work card: the whole card opens the project when it has a link */
+function SmallCard({ href, children }: { href?: string; children: React.ReactNode }) {
+  const cls = "group block h-full overflow-hidden rounded-[20px] border border-line bg-mist";
+  return href ? (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={`${cls} transition-all duration-500 hover:-translate-y-1 hover:border-violet-mid hover:shadow-lift`}
+    >
+      {children}
+    </a>
+  ) : (
+    <article className={cls}>{children}</article>
   );
 }

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { bestWork, caseStudies, moreWork, selectedWork } from "@/data/projects";
+import { bestWork } from "@/data/projects";
 import { reviews } from "@/data/reviews";
 import { site, whatsappLink } from "@/data/site";
 import { getAllPosts } from "@/lib/blog";
@@ -108,7 +108,7 @@ export default function Home() {
               { value: "5", label: "years designing product UI in Figma" },
               { value: "₦100M+", label: "a month in lending through Digiit, a product I designed" },
               {
-                value: String(caseStudies.length + selectedWork.length + moreWork.length),
+                value: "30+",
                 label: "products and sites designed or built",
               },
             ].map((s, i) => (
@@ -251,7 +251,7 @@ export default function Home() {
           </div>
           <Link
             href="/blog"
-            className="rounded-full border border-line bg-paper px-4 py-2 text-small font-medium shadow-soft transition-colors hover:border-violet hover:text-violet"
+            className="rounded-full border-[1.5px] border-violet bg-paper px-4 py-2 text-small font-medium shadow-soft transition-colors hover:bg-violet hover:text-white"
           >
             All articles →
           </Link>

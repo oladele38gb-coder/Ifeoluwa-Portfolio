@@ -33,7 +33,7 @@ export function Footer() {
             </a>
             <a
               href={`mailto:${site.email}`}
-              className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-6 py-3.5 text-small font-medium transition-colors hover:border-violet hover:text-violet"
+              className="inline-flex items-center gap-2 rounded-full border-[1.5px] border-violet bg-paper px-6 py-3.5 text-small font-medium transition-colors hover:bg-violet hover:text-white"
             >
               {site.email}
             </a>

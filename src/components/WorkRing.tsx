@@ -100,13 +100,16 @@ export function WorkRing({ items }: { items: Showcase[] }) {
         }}
       >
         {ring.map((p, i) => {
-          const href = p.caseStudy ? `/work/${p.caseStudy}` : `/work#${p.id}`;
+          const href = p.caseStudy ? `/work/${p.caseStudy}` : (p.href ?? `/work#${p.id}`);
+          const external = !p.caseStudy && !!p.href;
           return (
             <Link
               key={`${p.id}-${i}`}
               href={href}
+              target={external ? "_blank" : undefined}
+              rel={external ? "noopener noreferrer" : undefined}
               draggable={false}
-              aria-label={`${p.name}: ${p.tag}`}
+              aria-label={`${p.name}: ${p.tag}${external ? " (opens in a new tab)" : ""}`}
               tabIndex={p.clone ? -1 : undefined}
               aria-hidden={p.clone || undefined}
               onClick={(e) => drag.current.moved > 6 && e.preventDefault()}
@@ -127,7 +130,7 @@ export function WorkRing({ items }: { items: Showcase[] }) {
               <span className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 bg-gradient-to-t from-ink/75 to-transparent px-3 pb-2.5 pt-8 text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                 <span className="truncate text-small font-medium">{p.name}</span>
                 <span className="shrink-0 font-mono text-small uppercase tracking-wider text-white/75">
-                  {p.caseStudy ? "Case study" : p.year}
+                  {p.caseStudy ? "Case study" : p.href ? "Visit ↗" : p.year}
                 </span>
               </span>
             </Link>

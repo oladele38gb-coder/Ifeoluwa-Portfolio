@@ -59,14 +59,14 @@ export const caseStudies: CaseStudy[] = [
     links: [{ label: "Moodboard on Figma", href: "https://www.figma.com/board/jQ8kD5gZKU6PWnFLPZ8vRf/FUNDIT-Digiit?node-id=0-1" }],
     meta: [
       { label: "Deliverables", items: ["Product design", "Design system", "Prototype"] },
-      { label: "Timeline", items: ["2025 to 2026"] },
+      { label: "Timeline", items: ["2024 to 2026"] },
       { label: "What I did", items: ["Research", "UX & UI design", "Validation"] },
       { label: "Team", items: ["1 lead developer", "2 engineers", "1 ops lead"] },
     ],
     challenge:
       "I joined FUNDiT Finance as its first product designer, to digitalise the company's 8 finance products, starting with Digiit, its corporate staff loan. Employees of partner companies on payroll loans had to call customer support each time they needed help, HR teams had no dashboard to manage their staff's loans, and the operations team struggled to get important data.",
     solution:
-      "As lead product designer, I designed the vital interfaces the three sets of users needed (employees, HR and FUNDiT staff) within my first month, so we could roll them out without delay. Further improvements followed over the next 17 months, and monthly lending grew from ₦20M to over ₦100M in that time.",
+      "As lead product designer, I designed the vital interfaces the three sets of users needed (employees, HR and FUNDiT staff) within my first month, so we could roll them out without delay. Further improvements followed over the next 18 months, and monthly lending grew from ₦20M to over ₦100M in that time.",
     result: "Self-service took pressure off support, and a small view became a sales tool.",
     stats: [
       { value: "₦20M → ₦100M+", label: "Monthly lending, 18 months after launch" },
@@ -476,38 +476,57 @@ export type SmallProject = {
   name: string;
   year: string;
   blurb: string;
-  stack: "UI/UX" | "WordPress" | "Next.js" | "Chrome Extension";
+  stack: "UI/UX" | "WordPress" | "Next.js" | "Chrome Extension" | "Product Design";
   image?: string;
   icon?: string;
   category?: string;
+  /** Live site, or the Behance/Figma page. Leave out when the site is down. */
   href?: string;
 };
 
 export const selectedWork: SmallProject[] = [
-  { name: "Kaba", year: "2026", stack: "Next.js", image: "/projects/uiux/kaba-card.jpg", blurb: "Helps Lagosians find verified homes from licensed agents, with every fee shown upfront." },
+  { name: "Kaba", year: "2026", stack: "Next.js", image: "/projects/uiux/kaba-card.jpg", href: "https://kaba-rental.vercel.app/", blurb: "Helps Lagosians find verified homes from licensed agents, with every fee shown upfront." },
   { name: "Xenrad", year: "2025", stack: "UI/UX", image: "/projects/uiux/xenrad-card.jpg", blurb: "A dark-mode diagnostic interface for reviewing high-resolution CT scans." },
   { name: "Citizen Monitor", year: "2026", stack: "UI/UX", image: "/projects/uiux/citizen-monitor-mobile-app.jpg", blurb: "Offline-first mobile app for election observers to report results and incidents in real time." },
-  { name: "FUNDiT.com.ng", year: "2025", stack: "UI/UX", image: "/projects/wordpress/fundit-site-mockup.jpg", blurb: "The FUNDiT Finance website, built to drive loan applications and investor partnerships." },
-  { name: "Egghub", year: "2025", stack: "UI/UX", image: "/projects/uiux/egghub/egghub-mockup.jpg", blurb: "A subscription store with weekly or monthly plans, delivery tracking and pausing." },
-  { name: "Harmony ABA Centers", year: "2026", stack: "WordPress", image: "/projects/wordpress/harmony-card.jpg", blurb: "A parent-friendly site with insurance verification and patient intake flows." },
-  { name: "RCCG The Citadel", year: "2026", stack: "Next.js", image: "/projects/nextjs/citadel-card.jpg", blurb: "Weekly teachings, sermons, events, volunteer sign-up and prayer requests." },
-  { name: "Mimo Forms", year: "2026", stack: "Next.js", image: "/projects/nextjs/mimoforms-card.jpg", blurb: "A homepage built to turn visitors into sign-ups: features, use cases, pricing and FAQ." },
-  { name: "BloodSample360", year: "2023", stack: "WordPress", image: "/projects/wordpress/bloodsample360-card.jpg", blurb: "Redesigned booking so patients and clinics can schedule home blood draws." },
-  { name: "Cordlo Invoicing", year: "2025", stack: "WordPress", image: "/projects/side/cordlo-card.jpg", blurb: "Multi-currency quote-to-cash with automated reminders and clean PDFs." },
-  { name: "CrimeRecord", year: "2025", stack: "UI/UX", image: "/projects/uiux/crimerecord.png", blurb: "A dashboard to visualise crime reports and search records and warrants." },
-  { name: "AHII", year: "2023", stack: "UI/UX", image: "/projects/uiux/ahii.png", blurb: "An accessible journal publishing system and certified course directory." },
+  { name: "FUNDiT.com.ng", year: "2025", stack: "UI/UX", image: "/projects/wordpress/fundit-site-mockup.jpg", href: "https://fundit.com.ng/", blurb: "The FUNDiT Finance website, built to drive loan applications and investor partnerships." },
+  { name: "Egghub", year: "2025", stack: "UI/UX", image: "/projects/uiux/egghub/egghub-mockup.jpg", href: "https://www.behance.net/gallery/238097225/Egghub-Egg-Subscription-Delivery-Platform", blurb: "A subscription store with weekly or monthly plans, delivery tracking and pausing." },
+  { name: "Harmony ABA Centers", year: "2026", stack: "WordPress", image: "/projects/wordpress/harmony-card.jpg", href: "https://www.harmonyabacenters.com/", blurb: "A parent-friendly site with insurance verification and patient intake flows." },
+  { name: "RCCG The Citadel", year: "2026", stack: "Next.js", image: "/projects/nextjs/citadel-card.jpg", href: "https://www.rccgthecitadelchurch.co.uk/", blurb: "Weekly teachings, sermons, events, volunteer sign-up and prayer requests." },
+  { name: "Mimo Forms", year: "2026", stack: "Next.js", image: "/projects/nextjs/mimoforms-card.jpg", href: "https://mimoforms.com/", blurb: "A homepage built to turn visitors into sign-ups: features, use cases, pricing and FAQ." },
+  { name: "BloodSample360", year: "2023", stack: "WordPress", image: "/projects/wordpress/bloodsample360-card.jpg", href: "https://bloodsample360.com/", blurb: "Redesigned booking so patients and clinics can schedule home blood draws." },
+  { name: "Cordlo Invoicing", year: "2025", stack: "WordPress", image: "/projects/side/cordlo-card.jpg", href: "https://cordlo.com/", blurb: "Multi-currency quote-to-cash with automated reminders and clean PDFs." },
+  { name: "CrimeRecord", year: "2025", stack: "UI/UX", image: "/projects/uiux/crimerecord.png", href: "https://www.behance.net/gallery/224822473/Dashboard-for-State-Security-Service-(SSS)-in-Nigeria", blurb: "A dashboard to visualise crime reports and search records and warrants." },
+  { name: "AHII", year: "2023", stack: "UI/UX", image: "/projects/uiux/ahii.png", href: "https://www.behance.net/gallery/189014151/AHII-A-public-health-membership-platform", blurb: "An accessible journal publishing system and certified course directory." },
 ];
 
+// No href on purpose (checked 30 Nov 2026, sites down): Deliberate Kids (deliberatekids.com.ng),
+// Crystal Gold Care (crystalgoldcare.co.uk), Deliberate Christian (deliberatechristian.com),
+// Africana Villa (africanavilla.com), Afrikamombraids (afrikamombraids.com).
 export const moreWork: SmallProject[] = [
   { name: "Toybox Diversity Lab", year: "2023", stack: "WordPress", category: "Education", icon: "/projects/wordpress/qmutoyboxdiversitylab.png", href: "https://qmutoyboxdiversitylab.com/", blurb: "" },
   { name: "Sea League", year: "2026", stack: "Next.js", category: "Education · USA", icon: "/projects/favicons/sea-league.png", href: "https://beautiful-sea-league-website.vercel.app/", blurb: "" },
   { name: "Shiloh Oak", year: "2026", stack: "WordPress", category: "Healthcare · USA", icon: "/projects/favicons/shiloh-oak.png", href: "https://www.shilohoak.health/", blurb: "" },
   { name: "Radiant Waste", year: "2026", stack: "Next.js", category: "Local Services · USA", icon: "/projects/favicons/radiantrevs.png", href: "https://www.radiantrevs.com/", blurb: "" },
-  { name: "Deliberate Kids", year: "2026", stack: "Next.js", category: "Media & Publishing · Nigeria", icon: "/projects/uiux/deliberate-kids-icon.svg", href: "https://deliberatekids.com.ng/", blurb: "" },
-  { name: "Crystal Gold Care", year: "2022", stack: "WordPress", category: "Healthcare · UK", icon: "/projects/wordpress/crystalgoldcare.png", href: "http://crystalgoldcare.co.uk/", blurb: "" },
-  { name: "Deliberate Christian", year: "2025", stack: "Next.js", category: "Media & Publishing", icon: "/projects/favicons/deliberate-christian-nextjs.png", href: "https://deliberatechristian.com/", blurb: "" },
+  { name: "Deliberate Kids", year: "2026", stack: "Next.js", category: "Media & Publishing · Nigeria", icon: "/projects/uiux/deliberate-kids-icon.svg", blurb: "" },
+  { name: "Crystal Gold Care", year: "2022", stack: "WordPress", category: "Healthcare · UK", icon: "/projects/wordpress/crystalgoldcare.png", blurb: "" },
+  { name: "Deliberate Christian", year: "2025", stack: "Next.js", category: "Media & Publishing", icon: "/projects/favicons/deliberate-christian-nextjs.png", blurb: "" },
   { name: "WhatsApp Exporter", year: "2025", stack: "Chrome Extension", category: "Productivity", icon: "/projects/side/whatsapp-exporter.png", blurb: "" },
+  { name: "Manifest Bestie", year: "2024", stack: "Product Design", category: "Marketing & Coaching", icon: "/projects/uiux/manifest-bestie.png", href: "https://www.behance.net/gallery/210644443/Sales-funnel-Landing-page-uiux-design", blurb: "" },
+  { name: "Ollie & Pheesh", year: "2024", stack: "WordPress", category: "Events · Nigeria", icon: "/projects/favicons/olliegotpheeshed.png", href: "https://olliegotpheeshed.com/", blurb: "" },
+  { name: "Africana Villa", year: "2024", stack: "WordPress", category: "Ecommerce & Retail · USA", icon: "/projects/wordpress/africanavilla.png", blurb: "" },
+  { name: "Rayspark Solar", year: "2024", stack: "Next.js", category: "Renewable Energy · Nigeria", icon: "/projects/favicons/rayspark-website.png", href: "https://www.rayspark.com.ng/", blurb: "" },
+  { name: "Alpine", year: "2023", stack: "Product Design", category: "Government Relations · USA", icon: "/projects/uiux/alpine-website.png", href: "https://www.figma.com/proto/VlScUC2onGAyVrWa8RqLhW/Alpine-Group-Website?node-id=1-2&t=Ea6si2UQScu78i4e-1", blurb: "" },
+  { name: "Afrikamombraids", year: "2023", stack: "WordPress", category: "Ecommerce & Retail", icon: "/projects/wordpress/afrikamombraids.png", blurb: "" },
+  { name: "Sahara", year: "2022", stack: "Product Design", category: "Food & Logistics", icon: "/projects/uiux/sahara.png", href: "https://www.behance.net/gallery/149606319/Sahara-Multi-vendor-resturant-and-logitic-company", blurb: "" },
+  { name: "Liam Health", year: "2022", stack: "WordPress", category: "Healthcare", icon: "/projects/favicons/liamhealth.png", href: "https://liamhealth.com/", blurb: "" },
 ];
+
+/** Button text for a project's outside link */
+export function linkLabel(href: string) {
+  if (href.includes("behance.net")) return "View on Behance";
+  if (href.includes("figma.com")) return "View on Figma";
+  return "Visit live site";
+}
 
 export const behance = "https://www.behance.net/ajetomoifeoluw";
 
@@ -525,6 +544,8 @@ export type Showcase = {
   blurb: string;
   /** Set when the project has a full case study */
   caseStudy?: string;
+  /** Live site or Behance page, for projects without a case study */
+  href?: string;
 };
 
 function fromCase(slug: string, tag: string): Showcase {
@@ -534,7 +555,7 @@ function fromCase(slug: string, tag: string): Showcase {
 function fromSmall(name: string, tag: string, tint: string): Showcase {
   const s = selectedWork.find((p) => p.name === name)!;
   const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-  return { id, name: s.name, image: s.image!, tint, tag, year: s.year, blurb: s.blurb };
+  return { id, name: s.name, image: s.image!, tint, tag, year: s.year, blurb: s.blurb, href: s.href };
 }
 
 export const bestWork: Showcase[] = [
