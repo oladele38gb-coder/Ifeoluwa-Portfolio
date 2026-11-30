@@ -14,7 +14,6 @@ Deploy by importing the repo into Vercel (no extra config needed).
 
 | What | Where |
 |---|---|
-| Resume PDF | Add `public/resume.pdf` (the header and About page link to it) |
 | Real client reviews | `src/data/reviews.ts`: replace the quotes and remove `placeholder: true` |
 | Blog posts | `content/blog/*.md`: the four posts are samples (`sample: true` shows a badge). Edit or delete them |
 | About copy | `src/app/about/page.tsx`: drafted from the old site, so check the timeline and numbers |

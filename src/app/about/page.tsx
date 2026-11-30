@@ -47,10 +47,10 @@ export default function AboutPage() {
       <section className="grid items-center gap-12 pt-16 sm:pt-24 md:grid-cols-[1.1fr_0.9fr] md:gap-16">
         <Reveal>
           <p className="eyebrow">About me</p>
-          <h1 className="display mt-5 text-5xl font-medium sm:text-7xl">
+          <h1 className="display mt-5 text-display font-medium">
             Hi, I&apos;m Ife. <span className="serif-i">Designer, builder, writer.</span>
           </h1>
-          <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted">
+          <div className="mt-8 space-y-5 text-body leading-relaxed text-muted">
             <p>
               I&apos;m Ifeoluwa Ajetomobi, a product designer based in {site.location.label.replace(", NG", ", Nigeria")}. I help startups make
               their digital products less confusing and more beautiful, and I make sure people can find them on Google.
@@ -70,16 +70,9 @@ export default function AboutPage() {
               href={whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-medium text-white transition-all hover:bg-violet hover:shadow-lift"
+              className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-small font-medium text-white transition-all hover:bg-violet hover:shadow-lift"
             >
               <WhatsAppIcon className="size-4" /> Work with me
-            </a>
-            <a
-              href={site.resume}
-              download
-              className="rounded-full border border-line px-6 py-3.5 text-sm font-medium transition-colors hover:border-violet hover:text-violet"
-            >
-              Download resume
             </a>
           </div>
         </Reveal>
@@ -102,23 +95,23 @@ export default function AboutPage() {
               <span className="live-ping absolute inline-flex size-full rounded-full bg-live" />
               <span className="relative inline-flex size-2 rounded-full bg-live" />
             </span>
-            <span className="text-sm font-medium">Available for new projects</span>
+            <span className="text-small font-medium">Available for new projects</span>
           </div>
         </Reveal>
       </section>
 
       {/* Numbers */}
       <Reveal className="mt-28">
-        <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-[22px] border border-line bg-line md:grid-cols-4">
+        <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-[22px] border border-line bg-line">
           {[
             ["7+", "Years in WordPress"],
             ["5+", "Years in Figma"],
             ["30+", "Products & sites shipped"],
             ["₦100M+", "Monthly lending on a product I designed"],
           ].map(([v, l]) => (
-            <div key={l} className="flex flex-col bg-paper p-6 sm:p-8">
-              <dt className="order-2 mt-2 text-sm text-muted">{l}</dt>
-              <dd className="order-1 text-3xl font-medium tracking-tight sm:text-4xl">{v}</dd>
+            <div key={l} className="flex flex-col bg-paper p-5 sm:p-8">
+              <dt className="order-2 mt-2 text-small text-muted">{l}</dt>
+              <dd className="order-1 text-display font-medium tracking-tight">{v}</dd>
             </div>
           ))}
         </dl>
@@ -138,9 +131,9 @@ export default function AboutPage() {
           ].map(([t, d], i) => (
             <Reveal key={t} delay={(i % 2) * 0.06}>
               <div className="h-full rounded-[20px] border border-line p-6 transition-colors hover:border-violet-mid hover:bg-violet-soft/40">
-                <span className="font-mono text-xs text-violet">0{i + 1}</span>
-                <h3 className="mt-6 text-lg font-medium">{t}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">{d}</p>
+                <span className="font-mono text-small text-violet">0{i + 1}</span>
+                <h3 className="mt-6 text-body font-medium">{t}</h3>
+                <p className="mt-2 text-small leading-relaxed text-muted">{d}</p>
               </div>
             </Reveal>
           ))}
@@ -156,8 +149,8 @@ export default function AboutPage() {
           {timeline.map((t, i) => (
             <Reveal as="li" key={t.role + t.org} delay={i * 0.05} className="relative">
               <span className="absolute -left-[37px] top-1.5 size-2.5 rounded-full bg-violet ring-4 ring-paper" />
-              <p className="font-mono text-xs text-muted">{t.years}</p>
-              <h3 className="mt-1 text-lg font-medium">
+              <p className="font-mono text-small text-muted">{t.years}</p>
+              <h3 className="mt-1 text-body font-medium">
                 {t.role} <span className="font-normal text-muted">· {t.org}</span>
               </h3>
               <p className="mt-2 max-w-2xl leading-relaxed text-muted">{t.text}</p>
@@ -174,7 +167,7 @@ export default function AboutPage() {
         <ul className="divide-y divide-line border-y border-line">
           {principles.map(([t, d]) => (
             <Reveal as="li" key={t} className="grid gap-2 py-6 sm:grid-cols-[1fr_1.4fr] sm:gap-8">
-              <p className="serif-i text-2xl">{t}</p>
+              <p className="text-body font-medium tracking-tight">{t}</p>
               <p className="leading-relaxed text-muted">{d}</p>
             </Reveal>
           ))}
@@ -193,11 +186,11 @@ export default function AboutPage() {
                 <span className="relative size-7 overflow-hidden rounded-full bg-mist">
                   <Image src={t.logo} alt="" fill sizes="28px" unoptimized={t.logo.endsWith(".svg")} className="object-contain p-1" />
                 </span>
-                <span className="text-sm">{t.name}</span>
+                <span className="text-small">{t.name}</span>
               </li>
             ))}
           </ul>
-          <Link href="/#work" className="mt-8 inline-block text-sm font-medium underline underline-offset-4 hover:text-violet">
+          <Link href="/#work" className="mt-8 inline-block text-small font-medium underline underline-offset-4 hover:text-violet">
             See the work these tools made →
           </Link>
         </Reveal>

@@ -23,11 +23,11 @@ export default function WorkPage() {
     <div className="mx-auto max-w-6xl px-5 sm:px-8">
       <Reveal className="pt-16 sm:pt-24">
         <p className="eyebrow">Work · 2022–2026</p>
-        <h1 className="display mt-5 max-w-4xl text-5xl font-medium sm:text-7xl">
+        <h1 className="display mt-5 max-w-4xl text-display font-medium">
           Products I&apos;ve designed,{" "}
           <span className="serif-i">and shipped.</span>
         </h1>
-        <p className="mt-6 max-w-xl text-lg text-muted">
+        <p className="mt-6 max-w-xl text-body text-muted">
           My ten strongest projects first, from fintech dashboards to AI-built
           products. Case studies walk through the problem, the process and the
           results.
@@ -35,7 +35,7 @@ export default function WorkPage() {
       </Reveal>
 
       <section className="mt-16">
-        <h2 className="text-lg font-medium">
+        <h2 className="text-body font-medium">
           Best work <span className="text-muted">· {bestWork.length}</span>
         </h2>
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-6 lg:gap-6">
@@ -58,7 +58,7 @@ export default function WorkPage() {
       {otherCaseStudies.length > 0 && (
         <section className="mt-28">
           <Reveal>
-            <h2 className="text-lg font-medium">
+            <h2 className="text-body font-medium">
               More case studies{" "}
               <span className="text-muted">· {otherCaseStudies.length}</span>
             </h2>
@@ -75,7 +75,7 @@ export default function WorkPage() {
 
       <section className="mt-28">
         <Reveal>
-          <h2 className="text-lg font-medium">
+          <h2 className="text-body font-medium">
             Selected work{" "}
             <span className="text-muted">· {otherSelectedWork.length}</span>
           </h2>
@@ -100,14 +100,14 @@ export default function WorkPage() {
                 <div className="p-5">
                   <div className="flex items-center justify-between gap-3">
                     <h3 className="font-medium">{p.name}</h3>
-                    <span className="font-mono text-[11px] text-muted">
+                    <span className="font-mono text-small text-muted">
                       {p.year}
                     </span>
                   </div>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted">
+                  <p className="mt-1.5 text-small leading-relaxed text-muted">
                     {p.blurb}
                   </p>
-                  <span className="mt-4 inline-block rounded-full bg-violet-soft px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-violet">
+                  <span className="mt-4 inline-block rounded-full bg-violet-soft px-2.5 py-1 font-mono text-small uppercase tracking-wider text-violet">
                     {p.stack}
                   </span>
                 </div>
@@ -119,7 +119,7 @@ export default function WorkPage() {
 
       <section className="mt-28">
         <Reveal>
-          <h2 className="text-lg font-medium">More work</h2>
+          <h2 className="text-body font-medium">More work</h2>
           <p className="mt-2 max-w-lg text-muted">
             A quick list of other sites and tools I&apos;ve designed or built.
           </p>
@@ -140,12 +140,12 @@ export default function WorkPage() {
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block font-medium">{p.name}</span>
-                  <span className="block text-sm text-muted">{p.category}</span>
+                  <span className="block text-small text-muted">{p.category}</span>
                 </span>
-                <span className="hidden rounded-full border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-muted sm:inline">
+                <span className="hidden rounded-full border border-line px-2.5 py-1 font-mono text-small uppercase tracking-wider text-muted sm:inline">
                   {p.stack}
                 </span>
-                <span className="w-12 text-right font-mono text-xs text-muted">
+                <span className="w-12 text-right font-mono text-small text-muted">
                   {p.year}
                 </span>
                 <span className="w-5 text-right text-muted transition-colors group-hover:text-violet">
@@ -173,7 +173,7 @@ export default function WorkPage() {
             );
           })}
         </ul>
-        <p className="mt-6 text-sm text-muted">
+        <p className="mt-6 text-small text-muted">
           Playground explorations live on{" "}
           <a
             href={behance}
@@ -208,7 +208,7 @@ function BestCard({ p, wide }: { p: Showcase; wide: boolean }) {
           className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]"
         />
         {p.caseStudy && (
-          <span className="absolute left-4 top-4 rounded-full bg-ink/85 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-white backdrop-blur">
+          <span className="absolute left-4 top-4 rounded-full bg-ink/85 px-2.5 py-1 font-mono text-small uppercase tracking-wider text-white backdrop-blur">
             Case study
           </span>
         )}
@@ -218,17 +218,17 @@ function BestCard({ p, wide }: { p: Showcase; wide: boolean }) {
           <h3 className="font-medium tracking-tight group-hover:text-violet">
             {p.name}
           </h3>
-          <span className="shrink-0 font-mono text-[11px] text-muted">
+          <span className="shrink-0 font-mono text-small text-muted">
             {p.year}
           </span>
         </div>
-        <p className="mt-1.5 text-sm leading-relaxed text-muted">{p.blurb}</p>
+        <p className="mt-1.5 text-small leading-relaxed text-muted">{p.blurb}</p>
         <div className="mt-4 flex items-center justify-between gap-3">
-          <span className="rounded-full bg-violet-soft px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-violet">
+          <span className="rounded-full bg-violet-soft px-2.5 py-1 font-mono text-small uppercase tracking-wider text-violet">
             {p.tag}
           </span>
           {p.caseStudy && (
-            <span className="text-sm font-medium text-ink transition-colors group-hover:text-violet">
+            <span className="text-small font-medium text-ink transition-colors group-hover:text-violet">
               Read case study →
             </span>
           )}

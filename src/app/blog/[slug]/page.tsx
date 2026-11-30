@@ -34,16 +34,16 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
         <p className="eyebrow mt-10">
           <span className="text-violet">{post.category}</span> · {formatDate(post.date)} · {post.readTime}
         </p>
-        <h1 className="display mt-5 text-4xl font-medium sm:text-6xl">{post.title}</h1>
-        <p className="mt-6 text-xl leading-relaxed text-muted">{post.excerpt}</p>
+        <h1 className="display mt-5 text-display font-medium">{post.title}</h1>
+        <p className="mt-6 text-body leading-relaxed text-muted">{post.excerpt}</p>
         <div className="mt-8 flex items-center gap-3 border-y border-line py-5">
           <Image src="/img/ife-avatar.jpg" alt="" width={40} height={40} className="size-10 rounded-full object-cover" />
           <div>
-            <p className="text-sm font-medium">{site.name}</p>
-            <p className="text-sm text-muted">{site.role}</p>
+            <p className="text-small font-medium">{site.name}</p>
+            <p className="text-small text-muted">{site.role}</p>
           </div>
           {post.sample && (
-            <span className="ml-auto rounded-full border border-dashed border-violet-mid px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-violet">
+            <span className="ml-auto rounded-full border border-dashed border-violet-mid px-2.5 py-1 font-mono text-small uppercase tracking-wider text-violet">
               Sample post
             </span>
           )}
@@ -54,7 +54,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
 
       {more.length > 0 && (
         <section className="mx-auto mt-28 max-w-6xl">
-          <h2 className="text-lg font-medium">Keep reading</h2>
+          <h2 className="text-body font-medium">Keep reading</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {more.map((p, i) => (
               <BlogCard key={p.slug} post={p} index={i + 1} />

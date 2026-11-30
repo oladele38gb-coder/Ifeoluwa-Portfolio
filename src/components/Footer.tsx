@@ -15,10 +15,10 @@ export function Footer() {
             </span>
             Available for work
           </p>
-          <h2 className="display mt-6 text-5xl font-medium sm:text-7xl">
+          <h2 className="display mt-6 text-display font-medium">
             Have a project <span className="serif-i">to design?</span>
           </h2>
-          <p className="mx-auto mt-6 max-w-xl text-lg text-muted">
+          <p className="mx-auto mt-6 max-w-xl text-body text-muted">
             Looking for a fast, reliable UI/UX designer, AI design-developer, WordPress web designer or SEO content
             writer? Let&apos;s bring your idea to life.
           </p>
@@ -27,13 +27,13 @@ export function Footer() {
               href={whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-medium text-white transition-all hover:bg-violet hover:shadow-lift"
+              className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-small font-medium text-white transition-all hover:bg-violet hover:shadow-lift"
             >
               <WhatsAppIcon className="size-4" /> Let&apos;s talk on WhatsApp
             </a>
             <a
               href={`mailto:${site.email}`}
-              className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-6 py-3.5 text-sm font-medium transition-colors hover:border-violet hover:text-violet"
+              className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-6 py-3.5 text-small font-medium transition-colors hover:border-violet hover:text-violet"
             >
               {site.email}
             </a>

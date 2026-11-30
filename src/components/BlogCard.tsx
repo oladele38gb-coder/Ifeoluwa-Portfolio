@@ -12,7 +12,7 @@ export function BlogCard({ post, index = 0 }: { post: PostMeta; index?: number }
   return (
     <Link href={`/blog/${post.slug}`} className="group flex h-full flex-col">
       <div className="relative aspect-[16/10] overflow-hidden rounded-[20px] border border-line" style={{ background: covers[index % covers.length] }}>
-        <span className="absolute left-4 top-4 rounded-full bg-paper/90 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-ink backdrop-blur">
+        <span className="absolute left-4 top-4 rounded-full bg-paper/90 px-3 py-1 font-mono text-small uppercase tracking-wider text-ink backdrop-blur">
           {post.category}
         </span>
         <span className="absolute bottom-4 right-4 flex size-10 translate-y-2 items-center justify-center rounded-full bg-paper text-ink opacity-0 shadow-soft transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
@@ -22,8 +22,8 @@ export function BlogCard({ post, index = 0 }: { post: PostMeta; index?: number }
       <p className="eyebrow mt-5">
         {formatDate(post.date)} · {post.readTime}
       </p>
-      <h3 className="mt-2 text-lg font-medium leading-snug tracking-tight transition-colors group-hover:text-violet">{post.title}</h3>
-      <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted">{post.excerpt}</p>
+      <h3 className="mt-2 text-body font-medium leading-snug tracking-tight transition-colors group-hover:text-violet">{post.title}</h3>
+      <p className="mt-2 line-clamp-2 text-small leading-relaxed text-muted">{post.excerpt}</p>
     </Link>
   );
 }

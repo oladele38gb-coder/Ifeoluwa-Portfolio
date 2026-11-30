@@ -15,7 +15,7 @@ export function NavLinks() {
             <Link
               href={item.href}
               aria-current={current ? "page" : undefined}
-              className={`block rounded-full px-3.5 py-2 font-mono text-[12px] font-semibold uppercase tracking-[0.1em] transition-colors sm:px-4 ${
+              className={`block rounded-full px-3.5 py-2 font-mono text-small font-semibold uppercase tracking-[0.1em] transition-colors sm:px-4 ${
                 current ? "bg-ink text-white" : "text-ink hover:bg-violet-soft hover:text-violet"
               }`}
             >

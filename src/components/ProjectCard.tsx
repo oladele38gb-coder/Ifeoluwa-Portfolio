@@ -22,7 +22,7 @@ export function ProjectCard({ p, tall = false }: { p: CaseStudy; tall?: boolean 
           />
         </div>
         {p.nda && (
-          <span className="absolute right-4 top-4 rounded-full bg-ink/80 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-white backdrop-blur">
+          <span className="absolute right-4 top-4 rounded-full bg-ink/80 px-2.5 py-1 font-mono text-small uppercase tracking-wider text-white backdrop-blur">
             NDA
           </span>
         )}
@@ -30,9 +30,9 @@ export function ProjectCard({ p, tall = false }: { p: CaseStudy; tall?: boolean 
       <div className="flex items-start justify-between gap-4 px-5 py-4">
         <div>
           <h3 className="font-medium tracking-tight">{p.name}</h3>
-          <p className="mt-0.5 text-sm text-muted">{p.headline}</p>
+          <p className="mt-0.5 text-small text-muted">{p.headline}</p>
         </div>
-        <span className="mt-0.5 shrink-0 font-mono text-[11px] text-muted">{p.years}</span>
+        <span className="mt-0.5 shrink-0 font-mono text-small text-muted">{p.years}</span>
       </div>
     </Link>
   );

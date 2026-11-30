@@ -13,8 +13,6 @@ export const site = {
   // International format, digits only (no +, no spaces).
   whatsapp: "2348063475332",
   whatsappMessage: "Hi Ife! I came across your portfolio and I'd love to chat about a project.",
-  // Drop the real CV into /public/resume.pdf
-  resume: "/resume.pdf",
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/ifeoluwa-ajetomobi/" },
     { label: "Behance", href: "https://www.behance.net/ajetomoifeoluw" },

@@ -125,8 +125,8 @@ export function WorkRing({ items }: { items: Showcase[] }) {
                 className="pointer-events-none object-cover object-top"
               />
               <span className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 bg-gradient-to-t from-ink/75 to-transparent px-3 pb-2.5 pt-8 text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                <span className="truncate text-[13px] font-medium">{p.name}</span>
-                <span className="shrink-0 font-mono text-[9px] uppercase tracking-wider text-white/75">
+                <span className="truncate text-small font-medium">{p.name}</span>
+                <span className="shrink-0 font-mono text-small uppercase tracking-wider text-white/75">
                   {p.caseStudy ? "Case study" : p.year}
                 </span>
               </span>

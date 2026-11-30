@@ -289,15 +289,15 @@ export function ToolsOrbit() {
                   <Sphere tool={activeTool} d={36} glow={false} />
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-sm font-medium">{activeTool.name}</span>
-                  <span className="block truncate text-sm text-muted">{activeTool.note}</span>
+                  <span className="block text-small font-medium">{activeTool.name}</span>
+                  <span className="block truncate text-small text-muted">{activeTool.note}</span>
                 </span>
               </>
             ) : (
-              <span className="w-full text-center text-sm text-muted">Tap a tool to see what I use it for · swipe to spin</span>
+              <span className="w-full text-center text-small text-muted">Tap a tool to see what I use it for · swipe to spin</span>
             )}
           </div>
-          <p className="mt-3 text-center text-xs text-muted">
+          <p className="mt-3 text-center text-small text-muted">
             Also in the kit:{" "}
             {tools
               .filter((t) => t.mobile === false)
@@ -373,8 +373,8 @@ function Orbiter({
           }`}
           role="tooltip"
         >
-          <span className="block text-xs font-medium text-white">{tool.name}</span>
-          <span className="block font-mono text-[10px] uppercase tracking-wider text-white/60">{tool.note}</span>
+          <span className="block text-small font-medium text-white">{tool.name}</span>
+          <span className="block font-mono text-small uppercase tracking-wider text-white/60">{tool.note}</span>
         </div>
       )}
     </motion.div>

@@ -41,7 +41,7 @@ export default function Home() {
                 </span>
               )}
             </div>
-            <p className="mt-7 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 font-mono text-[12px] font-semibold uppercase tracking-[0.16em] text-ink-2 sm:text-[13px]">
+            <p className="mt-7 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 font-mono text-small font-semibold uppercase tracking-[0.16em] text-ink-2">
               <span>Product designer &amp; developer</span>
               {["UI/UX", "WordPress", "SEO"].map((s) => (
                 <span key={s} className="flex items-center gap-3">
@@ -53,24 +53,24 @@ export default function Home() {
           </Reveal>
 
           <Reveal delay={0.08}>
-            <h1 className="display mt-6 text-[clamp(2.1rem,8.4vw,5.75rem)] font-medium">
+            <h1 className="display mt-6 text-display font-medium">
               Designed to be used,
               <br />
-              <span className="serif-i text-[1.1em]">
+              <span className="serif-i">
                 built to be found<span className="text-violet">.</span>
               </span>
             </h1>
           </Reveal>
 
           <Reveal delay={0.16}>
-            <p className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-muted">
+            <p className="mx-auto mt-8 max-w-xl text-body leading-relaxed text-muted">
               I&apos;m Ife. I design digital products people understand at first
               glance, then build them and get them found on Google.
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
               <Link
                 href="/work"
-                className="rounded-full bg-ink px-6 py-3.5 text-sm font-medium text-white transition-all hover:bg-violet hover:shadow-lift"
+                className="rounded-full bg-ink px-6 py-3.5 text-small font-medium text-white transition-all hover:bg-violet hover:shadow-lift"
               >
                 See my work
               </Link>
@@ -78,7 +78,7 @@ export default function Home() {
                 href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-line px-6 py-3.5 text-sm font-medium transition-colors hover:border-violet hover:text-violet"
+                className="inline-flex items-center gap-2 rounded-full border-[1.5px] border-violet px-6 py-3.5 text-small font-medium transition-colors hover:bg-violet hover:text-white"
               >
                 <WhatsAppIcon className="size-4" /> Say hello
               </a>
@@ -91,7 +91,7 @@ export default function Home() {
           <div className="mt-4 text-center">
             <Link
               href="/work"
-              className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-5 py-2.5 text-sm font-medium shadow-soft transition-colors hover:border-violet hover:text-violet"
+              className="inline-flex items-center gap-2 rounded-full border-[1.5px] border-violet bg-paper px-5 py-2.5 text-small font-medium shadow-soft transition-colors hover:bg-violet hover:text-white"
             >
               See all projects <span aria-hidden>→</span>
             </Link>
@@ -102,28 +102,26 @@ export default function Home() {
       {/* ───────── Proof in numbers ───────── */}
       <section aria-label="At a glance" className="mx-auto mt-20 max-w-6xl px-5 sm:mt-24 sm:px-8">
         <Reveal>
-          <dl className="grid grid-cols-2 border-y border-line md:grid-cols-4">
+          <dl className="grid grid-cols-2 border-y border-line xl:grid-cols-4">
             {[
-              { value: "7", unit: "yrs", label: "Designing and building on WordPress" },
-              { value: "5", unit: "yrs", label: "Designing product UI in Figma" },
-              { value: "₦100M+", unit: "/mo", label: "Lending through Digiit, a product I designed" },
+              { value: "7", label: "years designing and building on WordPress" },
+              { value: "5", label: "years designing product UI in Figma" },
+              { value: "₦100M+", label: "a month in lending through Digiit, a product I designed" },
               {
                 value: String(caseStudies.length + selectedWork.length + moreWork.length),
-                unit: "",
-                label: "Products and sites designed or built",
+                label: "products and sites designed or built",
               },
             ].map((s, i) => (
               <div
                 key={s.label}
-                className={`px-1 py-7 sm:px-6 sm:py-9 ${i % 2 ? "border-l border-line pl-5" : ""} ${i > 1 ? "border-t border-line md:border-t-0" : ""} ${i === 2 ? "md:border-l md:pl-6" : ""}`}
+                className={`px-1 py-7 sm:px-6 sm:py-9 ${i % 2 ? "border-l border-line pl-5" : ""} ${i > 1 ? "border-t border-line xl:border-t-0" : ""} ${i === 2 ? "xl:border-l xl:pl-6" : ""}`}
               >
                 <dt className="sr-only">{s.label}</dt>
                 <dd>
-                  <span className="display block text-4xl font-medium sm:text-5xl">
+                  <span className="display block text-display font-medium">
                     {s.value}
-                    {s.unit && <span className="serif-i ml-1 text-[0.6em] text-violet">{s.unit}</span>}
                   </span>
-                  <span className="mt-2 block max-w-[16rem] text-sm leading-snug text-muted">{s.label}</span>
+                  <span className="mt-2 block max-w-[16rem] text-small leading-snug text-muted">{s.label}</span>
                 </dd>
               </div>
             ))}
@@ -136,7 +134,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">My toolkit · {tools.length} tools</p>
-            <h2 className="display mt-4 text-4xl font-medium sm:text-6xl">
+            <h2 className="display mt-4 text-display font-medium">
               The tools I <span className="serif-i">work</span> with.
             </h2>
             <p className="mx-auto mt-5 max-w-md text-muted">
@@ -156,7 +154,7 @@ export default function Home() {
             <p className="eyebrow">
               My generalist&apos;s confession
             </p>
-            <p className="display mt-5 text-3xl font-medium sm:text-5xl">
+            <p className="display mt-5 text-display font-medium">
               Most designers pick a lane.{" "}
               <span className="serif-i text-violet">
                 I built a highway.
@@ -169,12 +167,12 @@ export default function Home() {
             </p>
             <Link
               href="/about"
-              className="mt-8 inline-block rounded-full bg-ink px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-violet"
+              className="mt-8 inline-block rounded-full bg-ink px-5 py-3 text-small font-medium text-white transition-colors hover:bg-violet"
             >
               More about me →
             </Link>
           </div>
-          <ul className="grid grid-cols-2 gap-3">
+          <ul className="grid gap-3 min-[480px]:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">
             {[
               ["01", "UI/UX & Product Design"],
               ["02", "AI Design & Development"],
@@ -185,8 +183,8 @@ export default function Home() {
                 key={n}
                 className="rounded-2xl border border-violet-mid/60 bg-paper p-5 shadow-soft transition-colors hover:border-violet"
               >
-                <span className="font-mono text-xs text-violet">{n}</span>
-                <p className="mt-6 font-medium leading-snug">{label}</p>
+                <span className="font-mono text-small text-violet">{n}</span>
+                <p className="mt-3 font-medium leading-snug min-[480px]:mt-6">{label}</p>
               </li>
             ))}
           </ul>
@@ -197,7 +195,7 @@ export default function Home() {
       <section className="mx-auto mt-28 max-w-6xl px-5 sm:mt-36 sm:px-8">
         <Reveal className="max-w-2xl">
           <p className="eyebrow">Kind words</p>
-          <h2 className="display mt-4 text-4xl font-medium sm:text-6xl">
+          <h2 className="display mt-4 text-display font-medium">
             What clients <span className="serif-i">say.</span>
           </h2>
         </Reveal>
@@ -219,20 +217,20 @@ export default function Home() {
                     d="M0 24V14.4C0 6.4 4.3 1.6 12.8 0l1.4 3.2C9.7 4.5 7.5 7.1 7.2 11H13v13H0Zm18.4 0V14.4C18.4 6.4 22.7 1.6 31.2 0l1.4 3.2c-4.5 1.3-6.7 3.9-7 7.8h5.8v13H18.4Z"
                   />
                 </svg>
-                <blockquote className="mt-5 text-lg leading-relaxed text-ink-2">
+                <blockquote className="mt-5 text-body leading-relaxed text-ink-2">
                   {r.quote}
                 </blockquote>
                 <figcaption className="mt-7 flex items-center gap-3">
-                  <span className="flex size-10 items-center justify-center rounded-full bg-violet-soft font-mono text-xs text-violet">
+                  <span className="flex size-10 items-center justify-center rounded-full bg-violet-soft font-mono text-small text-violet">
                     {r.initials}
                   </span>
                   <span>
-                    <span className="block text-sm font-medium">{r.name}</span>
-                    <span className="block text-sm text-muted">{r.title}</span>
+                    <span className="block text-small font-medium">{r.name}</span>
+                    <span className="block text-small text-muted">{r.title}</span>
                   </span>
                 </figcaption>
                 {r.placeholder && (
-                  <span className="absolute right-5 top-5 rounded-full border border-dashed border-violet-mid px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-violet">
+                  <span className="absolute right-5 top-5 rounded-full border border-dashed border-violet-mid px-2 py-0.5 font-mono text-small uppercase tracking-wider text-violet">
                     Sample
                   </span>
                 )}
@@ -247,13 +245,13 @@ export default function Home() {
         <Reveal className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="eyebrow">Notes &amp; writing</p>
-            <h2 className="display mt-4 text-4xl font-medium sm:text-6xl">
+            <h2 className="display mt-4 text-display font-medium">
               From the <span className="serif-i">blog.</span>
             </h2>
           </div>
           <Link
             href="/blog"
-            className="rounded-full border border-line bg-paper px-4 py-2 text-xs font-medium shadow-soft transition-colors hover:border-violet hover:text-violet"
+            className="rounded-full border border-line bg-paper px-4 py-2 text-small font-medium shadow-soft transition-colors hover:border-violet hover:text-violet"
           >
             All articles →
           </Link>

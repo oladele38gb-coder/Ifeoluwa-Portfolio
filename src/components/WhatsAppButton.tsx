@@ -22,7 +22,7 @@ export function WhatsAppButton() {
     >
       <span className="absolute inset-0 -z-10 rounded-full bg-[#25D366] wa-ping" aria-hidden="true" />
       <WhatsAppIcon className="size-6" />
-      <span className="max-w-0 overflow-hidden whitespace-nowrap text-sm font-medium transition-all duration-300 group-hover:max-w-40 group-focus-visible:max-w-40">
+      <span className="max-w-0 overflow-hidden whitespace-nowrap text-small font-medium transition-all duration-300 group-hover:max-w-40 group-focus-visible:max-w-40">
         Chat with me
       </span>
     </a>

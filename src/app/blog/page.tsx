@@ -14,7 +14,7 @@ export default function BlogPage() {
     <div className="mx-auto max-w-6xl px-5 sm:px-8">
       <Reveal className="pt-16 sm:pt-24">
         <p className="eyebrow">Blog</p>
-        <h1 className="display mt-5 max-w-3xl text-5xl font-medium sm:text-7xl">
+        <h1 className="display mt-5 max-w-3xl text-display font-medium">
           Notes on design, SEO <span className="serif-i">&amp; building with AI.</span>
         </h1>
       </Reveal>

@@ -34,18 +34,18 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
         <Reveal className="mt-10">
           <div className="flex flex-wrap items-center gap-2">
             {c.tags.map((t) => (
-              <span key={t} className="rounded-full bg-violet-soft px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-violet">
+              <span key={t} className="rounded-full bg-violet-soft px-3 py-1 font-mono text-small uppercase tracking-wider text-violet">
                 {t}
               </span>
             ))}
             {c.nda && (
-              <span className="rounded-full bg-ink px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-white">NDA restricted</span>
+              <span className="rounded-full bg-ink px-3 py-1 font-mono text-small uppercase tracking-wider text-white">NDA restricted</span>
             )}
           </div>
-          <h1 className="display mt-6 max-w-4xl text-4xl font-medium sm:text-6xl">
+          <h1 className="display mt-6 max-w-4xl text-display font-medium">
             {c.name}: <span className="serif-i">{c.headline.charAt(0).toLowerCase() + c.headline.slice(1)}</span>
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{c.intro}</p>
+          <p className="mt-6 max-w-2xl text-body leading-relaxed text-muted">{c.intro}</p>
           {c.links && (
             <div className="mt-8 flex flex-wrap gap-3">
               {c.links.map((l) => (
@@ -54,7 +54,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
                   href={l.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full bg-ink px-5 py-3 text-sm font-medium text-white transition-all hover:bg-violet hover:shadow-lift"
+                  className="rounded-full bg-ink px-5 py-3 text-small font-medium text-white transition-all hover:bg-violet hover:shadow-lift"
                 >
                   {l.label} ↗
                 </a>
@@ -84,12 +84,12 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
         <dl className="grid grid-cols-2 gap-6 border-y border-line py-8 md:grid-cols-4">
           <div>
             <dt className="eyebrow">Role</dt>
-            <dd className="mt-2 text-sm">{c.roles.join(", ")}</dd>
+            <dd className="mt-2 text-small">{c.roles.join(", ")}</dd>
           </div>
           {c.meta.slice(0, 3).map((m) => (
             <div key={m.label}>
               <dt className="eyebrow">{m.label}</dt>
-              <dd className="mt-2 space-y-0.5 text-sm">
+              <dd className="mt-2 space-y-0.5 text-small">
                 {m.items.map((it) => (
                   <span key={it} className="block">
                     {it}
@@ -105,11 +105,11 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
       <div className="mx-auto mt-16 grid max-w-6xl gap-12 px-5 sm:px-8 md:grid-cols-2">
         <Reveal>
           <p className="eyebrow">The challenge</p>
-          <p className="mt-4 text-lg leading-relaxed text-ink-2">{c.challenge}</p>
+          <p className="mt-4 text-body leading-relaxed text-ink-2">{c.challenge}</p>
         </Reveal>
         <Reveal delay={0.08}>
           <p className="eyebrow">The solution</p>
-          <p className="mt-4 text-lg leading-relaxed text-ink-2">{c.solution}</p>
+          <p className="mt-4 text-body leading-relaxed text-ink-2">{c.solution}</p>
         </Reveal>
       </div>
 
@@ -117,13 +117,13 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
       <Reveal className="mx-auto mt-16 max-w-6xl px-5 sm:px-8">
         <div className="rounded-[28px] bg-ink p-8 text-white sm:p-12">
           <p className="eyebrow !text-white/50">The result</p>
-          <p className="display mt-4 max-w-3xl text-3xl font-medium sm:text-4xl">{c.result}</p>
+          <p className="display mt-4 max-w-3xl text-display font-medium">{c.result}</p>
           {c.stats && (
-            <dl className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <dl className="mt-10 grid gap-8 md:grid-cols-2">
               {c.stats.map((s) => (
                 <div key={s.label} className="flex flex-col border-t border-white/15 pt-5">
-                  <dt className="order-2 mt-2 text-sm text-white/60">{s.label}</dt>
-                  <dd className="order-1 text-3xl font-medium tracking-tight text-violet-mid">{s.value}</dd>
+                  <dt className="order-2 mt-2 text-small text-white/60">{s.label}</dt>
+                  <dd className="order-1 text-display font-medium tracking-tight text-violet-mid">{s.value}</dd>
                 </div>
               ))}
             </dl>
@@ -141,7 +141,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
           <h2 className="eyebrow pt-1.5">What I learned</h2>
           <div className="space-y-5">
             {c.learned.map((l) => (
-              <p key={l} className="serif-i text-2xl leading-snug text-ink sm:text-3xl">
+              <p key={l} className="text-body font-medium leading-snug text-ink">
                 “{l}”
               </p>
             ))}
@@ -149,7 +149,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
         </Reveal>
 
         <section className="mt-28">
-          <h2 className="text-lg font-medium">More case studies</h2>
+          <h2 className="text-body font-medium">More case studies</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2 md:gap-8">
             {others.map((p) => (
               <ProjectCard key={p.slug} p={p} />
@@ -165,16 +165,16 @@ function CaseSection({ s, n }: { s: Section; n: number }) {
   return (
     <section className="mt-24 grid gap-8 md:grid-cols-[220px_1fr]">
       <Reveal>
-        <p className="font-mono text-xs text-violet">{String(n).padStart(2, "0")}</p>
-        <h2 className="mt-2 text-xl font-medium tracking-tight">{s.title}</h2>
+        <p className="font-mono text-small text-violet">{String(n).padStart(2, "0")}</p>
+        <h2 className="mt-2 text-body font-medium tracking-tight">{s.title}</h2>
       </Reveal>
 
       <div className="min-w-0 space-y-10">
         {(s.lead || s.body) && (
           <Reveal className="space-y-4">
-            {s.lead && <p className="text-2xl font-medium leading-snug tracking-tight">{s.lead}</p>}
+            {s.lead && <p className="text-body font-medium leading-snug tracking-tight">{s.lead}</p>}
             {s.body?.map((b) => (
-              <p key={b} className="text-lg leading-relaxed text-muted">
+              <p key={b} className="text-body leading-relaxed text-muted">
                 {b}
               </p>
             ))}
@@ -188,7 +188,7 @@ function CaseSection({ s, n }: { s: Section; n: number }) {
                 <p className="eyebrow">{g.heading}</p>
                 <ul className="mt-4 space-y-2">
                   {g.items.map((q) => (
-                    <li key={q} className="rounded-xl rounded-tl-sm bg-paper px-3.5 py-2.5 text-sm text-ink-2 shadow-soft">
+                    <li key={q} className="rounded-xl rounded-tl-sm bg-paper px-3.5 py-2.5 text-small text-ink-2 shadow-soft">
                       “{q}”
                     </li>
                   ))}
@@ -205,7 +205,7 @@ function CaseSection({ s, n }: { s: Section; n: number }) {
                 <p className="font-medium">{g.heading}</p>
                 <ul className="mt-3 space-y-2">
                   {g.items.map((it) => (
-                    <li key={it} className="flex gap-2.5 text-sm leading-relaxed text-muted">
+                    <li key={it} className="flex gap-2.5 text-small leading-relaxed text-muted">
                       <span className="mt-2 size-1.5 shrink-0 rounded-full bg-violet" />
                       {it}
                     </li>
@@ -223,9 +223,9 @@ function CaseSection({ s, n }: { s: Section; n: number }) {
                 key={o.label}
                 className={`rounded-2xl p-5 ${o.chosen ? "bg-violet text-white shadow-lift" : "border border-line bg-paper"}`}
               >
-                <p className={`font-mono text-[10px] uppercase tracking-wider ${o.chosen ? "text-white/70" : "text-muted"}`}>{o.label}</p>
+                <p className={`font-mono text-small uppercase tracking-wider ${o.chosen ? "text-white/70" : "text-muted"}`}>{o.label}</p>
                 <p className="mt-3 font-medium leading-snug">{o.title}</p>
-                <p className={`mt-2 text-sm leading-relaxed ${o.chosen ? "text-white/80" : "text-muted"}`}>{o.text}</p>
+                <p className={`mt-2 text-small leading-relaxed ${o.chosen ? "text-white/80" : "text-muted"}`}>{o.text}</p>
               </div>
             ))}
           </Reveal>
@@ -234,7 +234,7 @@ function CaseSection({ s, n }: { s: Section; n: number }) {
         {s.images && <Gallery images={s.images} />}
 
         {s.nda && (
-          <div className="flex items-center gap-3 rounded-2xl border border-dashed border-line px-5 py-4 text-sm text-muted">
+          <div className="flex items-center gap-3 rounded-2xl border border-dashed border-line px-5 py-4 text-small text-muted">
             <svg viewBox="0 0 16 16" className="size-4 shrink-0 text-violet" aria-hidden="true">
               <path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2M3.5 7h9v7h-9z" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
             </svg>
@@ -263,7 +263,7 @@ function Gallery({ images }: { images: Img[] }) {
                 className="w-full rounded-xl bg-white"
               />
             </div>
-            {img.caption && <figcaption className="mt-3 text-sm text-muted">{img.caption}</figcaption>}
+            {img.caption && <figcaption className="mt-3 text-small text-muted">{img.caption}</figcaption>}
           </figure>
         </Reveal>
       ))}
